@@ -1,0 +1,8 @@
+# Build output
+build/
+*.o
+*.d
+*.elf
+*.nacp
+*.nro
+*.map
